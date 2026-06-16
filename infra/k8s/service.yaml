@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: stoic-easley-da5dcb3a0c-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: stoic-easley-da5dcb3a0c
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
